@@ -11,3 +11,4 @@ Welcome to the Arsenal wiki!
 
 # 项目自动构造
 ###[【grunt整合版】30分钟学会使用grunt打包前端代码](http://www.cnblogs.com/yexiaochai/p/3603389.html)
+### [gulp](http://www.cnblogs.com/2050/p/4198792.html)
