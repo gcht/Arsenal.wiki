@@ -16,3 +16,7 @@ Welcome to the Arsenal wiki!
 
 # git
 ## [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+
+
+
+## [Android studio第一次使用配置（三）gradle项目构建](http://www.th7.cn/Program/Android/201507/495477.shtml)
