@@ -16,6 +16,8 @@ Welcome to the Arsenal wiki!
 
 ### webpack相关
 ##### [入门Webpack，看这篇就够了](http://www.jianshu.com/p/42e11515c10f#)
+##### [Webpack傻瓜式指南（一）](https://zhuanlan.zhihu.com/p/20367175?columnSlug=FrontendMagazine)
+
 ### git
 ##### [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
