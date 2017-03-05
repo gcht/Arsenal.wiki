@@ -45,3 +45,4 @@ Welcome to the Arsenal wiki!
 * [aos.js-超赞页面滚动元素动画jQuery动画库](http://www.html5tricks.com/demo/jquery-page-scroll-animation/index.html)
 * [loading 菊花转](http://www.html5tricks.com/demo/jquery-loading-spin-js/index.html#?lines=22&length=9&width=2&radius=10&corners=3&rotate=0&trail=90&speed=5)
 * [loading － 蓝色魔方](http://www.html5tricks.com/demo/css3-3d-cube-loading/index.html)
+* [loading - 大全](http://www.html5tricks.com/demo/css3-3d-cube-loading/index.html)
