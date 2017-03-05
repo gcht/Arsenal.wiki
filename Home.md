@@ -42,3 +42,5 @@ Welcome to the Arsenal wiki!
 ###  动画
 * [散落花瓣](http://www.erdangjiade.com/jquery/12/1262/demo/)
 * [生日蛋糕蜡烛](http://www.html5tricks.com/demo/html5-css3-new-cake/index.html)
+* [aos.js-超赞页面滚动元素动画jQuery动画库](http://www.html5tricks.com/demo/jquery-page-scroll-animation/index.html)
+* [loading 菊花转](http://www.html5tricks.com/demo/jquery-loading-spin-js/index.html#?lines=22&length=9&width=2&radius=10&corners=3&rotate=0&trail=90&speed=5)
