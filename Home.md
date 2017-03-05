@@ -41,3 +41,4 @@ Welcome to the Arsenal wiki!
 
 ###  动画
 * [散落花瓣](http://www.erdangjiade.com/jquery/12/1262/demo/)
+* [生日蛋糕蜡烛](http://www.html5tricks.com/demo/html5-css3-new-cake/index.html)
