@@ -54,6 +54,6 @@ Welcome to the Arsenal wiki!
 * [solr实践（2）-- Solr6.2.0从Mysql上导入数据](http://blog.csdn.net/tanzhen1991910/article/details/53389559)
 
 ### mysql
-* [Mac MySQL与Workbench的链接问题）](http://www.jianshu.com/p/c7a0f9491370)
+* [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
 
 
