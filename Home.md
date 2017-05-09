@@ -51,7 +51,7 @@ Welcome to the Arsenal wiki!
 * [Solr6.2.1 学习笔记（一）搭建运行环境(两种方式)](http://blog.csdn.net/wbcg111/article/details/52809337)
 * [solr学习（一、solr最新6.2.0版本安装配置图文教程 ）](http://blog.csdn.net/uchenxy/article/details/52882709)
 * [Solr全文搜索引擎](http://www.jiisb.com/www/article/art_100.html)
-* [solr学习（一、solr最新6.2.0版本安装配置图文教程 ）](http://blog.csdn.net/uchenxy/article/details/52882709)
+* [solr实践（2）-- Solr6.2.0从Mysql上导入数据](http://blog.csdn.net/tanzhen1991910/article/details/53389559)
 * [solr学习（一、solr最新6.2.0版本安装配置图文教程 ）](http://blog.csdn.net/uchenxy/article/details/52882709)
 
 
