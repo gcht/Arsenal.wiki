@@ -54,6 +54,9 @@ Welcome to the Arsenal wiki!
 * [solr实践（2）-- Solr6.2.0从Mysql上导入数据](http://blog.csdn.net/tanzhen1991910/article/details/53389559)
 
 * [全文检索引擎 Solr 系列（2）— 全文检索基本原理](http://mp.weixin.qq.com/s?__biz=MjM5NzMyMjAwMA==&mid=2651478380&idx=2&sn=ff12f97a488ef5aaa95ea8fa7d2839ba&chksm=bd2535138a52bc05860a7fef180f88dde93e0120f7a007e719046273f2ec2c5543dd6b211af0&scene=21#wechat_redirect)
+* [solr在java中的使用](http://blog.csdn.net/u012385190/article/details/53115546)
+
+
 
 ### mysql
 * [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
