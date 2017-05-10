@@ -55,5 +55,7 @@ Welcome to the Arsenal wiki!
 
 ### mysql
 * [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
+* [solr6.2.1配置(含mysql数据导入)](https://my.oschina.net/u/2289011/blog/761302)
+
 
 
