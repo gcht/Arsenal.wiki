@@ -63,4 +63,8 @@ Welcome to the Arsenal wiki!
 * [solr6.2.1配置(含mysql数据导入)](https://my.oschina.net/u/2289011/blog/761302)
 
 
+INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
+ALTER TABLE tablename CHANGE columname columname TEXT CHARACTER SET utf8
+
+
 
