@@ -61,10 +61,10 @@ Welcome to the Arsenal wiki!
 ### mysql
 * [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
 * [solr6.2.1配置(含mysql数据导入)](https://my.oschina.net/u/2289011/blog/761302)
-INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
+* INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
 ALTER TABLE tablename CHANGE columname columname TEXT CHARACTER SET utf8
 
-# eclipse调试tomcat
+### eclipse调试tomcat
 * [declare -x CATALINA_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=9999"](http://blog.csdn.net/fcly2013/article/details/17751195/) 
 
 
