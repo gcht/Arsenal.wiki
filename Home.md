@@ -61,16 +61,19 @@ Welcome to the Arsenal wiki!
 ### mysql
 * [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
 * [solr6.2.1配置(含mysql数据导入)](https://my.oschina.net/u/2289011/blog/761302)
-* INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
+
+
+###### 插入
+INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
   
-#### 修改culumn编码为utf-8  
+##### 修改culumn编码为utf-8  
 ALTER TABLE tablename CHANGE columname columname TEXT CHARACTER SET utf8
 show full columns from iuapkb.kbIndexInfo    
 ALTER TABLE iuapkb.kbIndexInfo CHANGE descript descript TEXT CHARACTER SET utf8;    
 ALTER TABLE iuapkb.kbIndexInfo CHANGE author author TEXT CHARACTER SET utf8;    
 
 
-#### 修改table编码为utf-8
+##### 修改table编码为utf-8
 use iuapkb;    
 alter table `kbIndexInfo` convert to character set utf8;      
 ### eclipse调试tomcat
