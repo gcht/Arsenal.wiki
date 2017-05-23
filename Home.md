@@ -75,7 +75,9 @@ ALTER TABLE iuapkb.kbIndexInfo CHANGE author author TEXT CHARACTER SET utf8;
 
 ##### 修改table编码为utf-8
 use iuapkb;    
-alter table `kbIndexInfo` convert to character set utf8;      
+alter table `kbIndexInfo` convert to character set utf8;  
+或者     
+alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;               
 ### eclipse调试tomcat
 * [declare -x CATALINA_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=9999"](http://blog.csdn.net/fcly2013/article/details/17751195/) 
 
