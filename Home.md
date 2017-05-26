@@ -1,4 +1,7 @@
 Welcome to the Arsenal wiki!
+### JS and mobile
+* [navigator.platform](https://github.com/gcht/Arsenal/wiki/js_navigator_platform)
+
 
 ### 移动布局篇
 * [移动端高清、多屏适配方案](http://www.cnblogs.com/lovesueee/p/4618454.html)
@@ -80,5 +83,4 @@ alter table `kbIndexInfo` convert to character set utf8;
 alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;               
 ### eclipse调试tomcat
 * [declare -x CATALINA_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=9999"](http://blog.csdn.net/fcly2013/article/details/17751195/) 
-
 
