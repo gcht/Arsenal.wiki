@@ -30,7 +30,9 @@ Welcome to the Arsenal wiki!
     
 ### git
 * [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
-    
+### react
+* [React+Webpack快速上手指南](http://www.jianshu.com/p/418e48e0cef1)
+
 ### Android开发相关
 * [ Android Studio之gradle的配置与介绍](http://blog.csdn.net/loongggdroid/article/details/47037413)
 * [Android studio第一次使用配置（三）gradle项目构建](http://www.th7.cn/Program/Android/201507/495477.shtml)
