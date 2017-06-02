@@ -23,7 +23,7 @@ Welcome to the Arsenal wiki!
 *[【grunt整合版】30分钟学会使用grunt打包前端代码](http://www.cnblogs.com/yexiaochai/p/3603389.html)
 * [前端构建工具gulpjs的使用介绍及技巧](http://www.cnblogs.com/2050/p/4198792.html)
 * [gulp详细入门教程](http://www.ydcss.com/archives/18#lesson5)
-    
+* [前端资源汇总](http://www.cnblogs.com/ys-wuhan/p/5832279.html)
 ### webpack相关
 * [入门Webpack，看这篇就够了](http://www.jianshu.com/p/42e11515c10f#)
 * [Webpack傻瓜式指南（一）](https://zhuanlan.zhihu.com/p/20367175?columnSlug=FrontendMagazine)
