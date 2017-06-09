@@ -1,4 +1,6 @@
 Welcome to the Arsenal wiki!
+### mac bash
+* [mac 安装ant 增加环境变量](http://www.jianshu.com/p/34bdfb5943e0)
 ### JS and mobile
 * [navigator.platform](https://github.com/gcht/Arsenal/wiki/js_navigator_platform)
 
@@ -86,4 +88,3 @@ alter table `kbIndexInfo` convert to character set utf8;
 alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;               
 ### eclipse调试tomcat
 * [declare -x CATALINA_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=9999"](http://blog.csdn.net/fcly2013/article/details/17751195/) 
-
