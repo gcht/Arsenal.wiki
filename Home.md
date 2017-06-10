@@ -91,3 +91,4 @@ alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;
 
 ##### nutch
 * [ubuntu15.10下nutch2.2.1+mysql搭建爬虫平台](http://www.jianshu.com/p/5e30a6f24d59)
+
