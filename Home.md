@@ -88,3 +88,6 @@ alter table `kbIndexInfo` convert to character set utf8;
 alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;               
 ### eclipse调试tomcat
 * [declare -x CATALINA_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=9999"](http://blog.csdn.net/fcly2013/article/details/17751195/) 
+
+##### nutch
+* [ubuntu15.10下nutch2.2.1+mysql搭建爬虫平台](http://www.jianshu.com/p/5e30a6f24d59)
