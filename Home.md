@@ -69,8 +69,10 @@ Welcome to the Arsenal wiki!
 ### mysql
 * [Mac MySQL与Workbench的链接问题](http://www.jianshu.com/p/c7a0f9491370)
 * [solr6.2.1配置(含mysql数据导入)](https://my.oschina.net/u/2289011/blog/761302)
-
-
+#### mysql如何修改root密码
+使用命令行修改，用mysqladmin           
+格式：mysqladmin -u用户名 -p旧密码 password 新密码             
+例子：mysqladmin -uroot -p123456 password 123             
 ###### 插入
 INSERT INTO `iuapkb`.`kbIndexInfo` (`title`, `descript`) VALUES ('55', '66');
   
@@ -91,4 +93,3 @@ alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;
 
 ##### nutch
 * [ubuntu15.10下nutch2.2.1+mysql搭建爬虫平台](http://www.jianshu.com/p/5e30a6f24d59)
-
