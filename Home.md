@@ -6,6 +6,7 @@ Welcome to the Arsenal wiki!
 
 ### iOS js调试
 * [safari调试iPhone app web页面](http://blog.csdn.net/guoyuyanmen/article/details/52485439)
+* [Safari 前端开发调试 iOS 完美解决方案](http://www.2cto.com/kf/201403/283404.html)
 
 ### 移动布局篇
 * [移动端高清、多屏适配方案](http://www.cnblogs.com/lovesueee/p/4618454.html)
