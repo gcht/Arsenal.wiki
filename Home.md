@@ -4,6 +4,8 @@ Welcome to the Arsenal wiki!
 ### JS and mobile
 * [navigator.platform](https://github.com/gcht/Arsenal/wiki/js_navigator_platform)
 
+### iOS js调试
+* [safari调试iPhone app web页面](http://blog.csdn.net/guoyuyanmen/article/details/52485439)
 
 ### 移动布局篇
 * [移动端高清、多屏适配方案](http://www.cnblogs.com/lovesueee/p/4618454.html)
