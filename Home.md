@@ -96,3 +96,8 @@ alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;
 
 ##### nutch
 * [ubuntu15.10下nutch2.2.1+mysql搭建爬虫平台](http://www.jianshu.com/p/5e30a6f24d59)
+
+
+#### PPT
+* [￼Vue.js 在前端服务化上
+的实践与探索](http://pstatic.geekbang.org/pdf/593b7b39cfcc8.pdf?e=1499666604&token=eHNJKRTldoRsUX0uCP9M3icEhpbyh3VF9Nrk5UPM:OcWmj9XeuSCnd7p9y5xxccSAoZM=)
