@@ -101,3 +101,7 @@ alter table `iuapkb`.`kbIndexInfo` convert to character set utf8;
 #### PPT
 * [￼Vue.js 在前端服务化上
 的实践与探索](http://pstatic.geekbang.org/pdf/593b7b39cfcc8.pdf?e=1499666604&token=eHNJKRTldoRsUX0uCP9M3icEhpbyh3VF9Nrk5UPM:OcWmj9XeuSCnd7p9y5xxccSAoZM=)
+
+
+#### PPT
+* [￼财务报销建模－贝叶斯](http://pstatic.geekbang.org/pdf/593b7b39cfcc8.pdf?e=1499666604&token=eHNJKRTldoRsUX0uCP9M3icEhpbyh3VF9Nrk5UPM:OcWmj9XeuSCnd7p9y5xxccSAoZM=)
