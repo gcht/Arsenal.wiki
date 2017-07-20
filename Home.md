@@ -56,7 +56,8 @@ Welcome to the Arsenal wiki!
 * [loading 菊花转](http://www.html5tricks.com/demo/jquery-loading-spin-js/index.html#?lines=22&length=9&width=2&radius=10&corners=3&rotate=0&trail=90&speed=5)
 * [loading － 蓝色魔方](http://www.html5tricks.com/demo/css3-3d-cube-loading/index.html)
 * [loading - 大全](http://www.ithome.com/html/it/193053.htm)
-
+### apache
+* [https://mirrors.tuna.tsinghua.edu.cn/apache/](https://mirrors.tuna.tsinghua.edu.cn/apache/)
 ###  solr
 * [Solr清华镜像下载地址](https://mirrors.tuna.tsinghua.edu.cn/apache/lucene/solr/)
 * [http://www-eu.apache.org/dist/lucene/solr/](http://www-eu.apache.org/dist/lucene/)
