@@ -59,7 +59,7 @@ Welcome to the Arsenal wiki!
 
 ###  solr
 * [Solr清华镜像下载地址](https://mirrors.tuna.tsinghua.edu.cn/apache/lucene/solr/)
-* [Solr清华镜像下载地址](http://www-eu.apache.org/dist/lucene/)
+* [http://www-eu.apache.org/dist/lucene/solr/](http://www-eu.apache.org/dist/lucene/)
 * [Solr6.2.1 学习笔记（一）搭建运行环境(两种方式)](http://blog.csdn.net/wbcg111/article/details/52809337)
 * [solr学习（一、solr最新6.2.0版本安装配置图文教程 ）](http://blog.csdn.net/uchenxy/article/details/52882709)
 * [Solr全文搜索引擎](http://www.jiisb.com/www/article/art_100.html)
