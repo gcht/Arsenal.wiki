@@ -1,8 +1,5 @@
 ### scp
-         
-    利用scp命令来进行文件复制。
-
-    scp是有Security的文件copy，基于ssh登录。操作起来比较方便，比如要把当前一个文件copy到远程另外一台主机上，可以如下命令。
+scp是有Security的文件copy，基于ssh登录。操作起来比较方便，比如要把当前一个文件copy到远程另外一台主机上，可以如下命令。
          
         scp /Users/gct/work/solrhome/yycloudkbcore/conf/data-config.xml root@10.3.13.4:/home/gct/kb_home/yycloudkbcore/conf
 
@@ -12,9 +9,9 @@
 常用拷贝：    
     
     scp /Users/gct/softwares/apache-tomcat-8.5.14/webapps/kb/WEB-INF/lib/fastjson-1.2.7.jar  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/WEB-INF/lib/
+       
 
-
-    如果想反过来操作，把文件从远程主机copy到当前系统，也很简单。
+如果想反过来操作，把文件从远程主机copy到当前系统，也很简单。
     
         scp -r root@10.3.13.4:/home/gct/kb_home/yycloudkbcore/conf/managed-schema /Users/gct/work/aiserver/
       
