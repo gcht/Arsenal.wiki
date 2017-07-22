@@ -5,6 +5,7 @@
     scp是有Security的文件copy，基于ssh登录。操作起来比较方便，比如要把当前一个文件copy到远程另外一台主机上，可以如下命令。
          
         scp /home/daisy/full.tar.gz root@172.19.2.75:/home/root
+        scp /Users/gct/work/solrhome/yycloudkbcore/conf/data-config.xml root@10.3.13.4:/home/gct/kb_home/yycloudkbcore/conf
 
     然后会提示你输入另外那台172.19.2.75主机的root用户的登录密码，接着就开始copy了。
 
