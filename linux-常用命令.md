@@ -9,7 +9,8 @@
     然后会提示你输入另外那台172.19.2.75主机的root用户的登录密码，接着就开始copy了。
 
 
-常用拷贝：
+常用拷贝：    
+    
     scp /Users/gct/softwares/apache-tomcat-8.5.14/webapps/kb/WEB-INF/lib/fastjson-1.2.7.jar  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/WEB-INF/lib/
 
 
