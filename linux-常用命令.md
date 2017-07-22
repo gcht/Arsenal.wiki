@@ -8,6 +8,11 @@
 
     然后会提示你输入另外那台172.19.2.75主机的root用户的登录密码，接着就开始copy了。
 
+
+常用拷贝：
+    scp /Users/gct/softwares/apache-tomcat-8.5.14/webapps/kb/WEB-INF/lib/fastjson-1.2.7.jar  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/WEB-INF/lib/
+
+
     如果想反过来操作，把文件从远程主机copy到当前系统，也很简单。
     
         scp -r root@10.3.13.4:/home/gct/kb_home/yycloudkbcore/conf/managed-schema /Users/gct/work/aiserver/
