@@ -20,4 +20,7 @@ scp是有Security的文件copy，基于ssh登录。操作起来比较方便，�
  ### kill -9 25447
 
 
-### scp -r /Users/gct/Downloads/mkb2  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/
+### scp
+scp -r /Users/gct/Downloads/com.yyuap.mkb.jar  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/WEB-INF/lib/     
+scp -r /Users/gct/Downloads/mkb2  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/    
+scp -r /Users/gct/Downloads/robot2_web.html  root@10.3.13.4:/home/gct/apache-tomcat-8.5.16/webapps/kb/mkb2/html/app_robot/      
