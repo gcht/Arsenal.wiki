@@ -1,1 +1,1 @@
-[JSX转换成标准的JavaScript](http://lib.csdn.net/article/react/22694)
+[JSX转换成标准的JavaScript两种方式：在线和离线](http://lib.csdn.net/article/react/22694)
