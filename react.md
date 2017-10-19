@@ -1,0 +1,1 @@
+[JSX转换成标准的JavaScript](http://lib.csdn.net/article/react/22694)
