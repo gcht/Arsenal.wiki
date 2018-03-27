@@ -4,6 +4,9 @@ Welcome to the Arsenal wiki!
 # JS and mobile
 * [navigator.platform](https://github.com/gcht/Arsenal/wiki/js_navigator_platform)
 
+# Java
+* [spring ioc原理（看完后大家可以自己写一个spring）](https://blog.csdn.net/it_man/article/details/4402245)
+
 # iOS js调试
 * [safari调试iPhone app web页面](http://blog.csdn.net/guoyuyanmen/article/details/52485439)
 * [Safari 前端开发调试 iOS 完美解决方案](http://www.2cto.com/kf/201403/283404.html)
