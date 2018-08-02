@@ -59,5 +59,49 @@ UI模版服务具有以下功能：
 此处注明maven依赖配置（可选）
 ## API ##
 此处对REST API和SDK API进行描述
+
+### 引入模板sdk以及环境配置信息
+开发人员要想使用模板服务需要引入模板依赖的sdk maven 坐标
+     
+`
+<dependency>
+  <groupId>com.yonyou.iuap</groupId>
+  <artifactId>uitemplate_sdk</artifactId>
+  <version>1.0-diwork-SNAPSHOT</version>
+</dependency>
+ `
+        
+引入配置信息文件uitemplate_sdk.properties ,该文件放到resouces 资源路径下     
+注意 ： 如果放到其他的路径下是识别不了的     
+
+配置信息内容如下 ：     
+
+引入模板sdk以及环境配置信息
+开发人员要想使用模板服务需要引入模板依赖的sdk maven 坐标
+<dependency>
+  <groupId>com.yonyou.iuap</groupId>
+  <artifactId>uitemplate_sdk</artifactId>
+  <version>1.0-diwork-SNAPSHOT</version>
+</dependency>
+
+引入配置信息文件uitemplate_sdk.properties ,该文件放到resouces 资源路径下
+注意 ： 如果放到其他的路径下是识别不了的
+
+配置信息内容如下 ：
+
+uitemplate.url 表示的是模板服务地址，可以根据自己的需求换成开发环境或是本地运行环境     
+accessKey ，accessScret 表示用于sdk rest 请求的加签认证使用的     
+
+### 模板sdk使用说明
+UITemplateRestSingleton singleton= UITemplateRestSingleton.newInstance(tenantId, sysId, userId);
+RestService restService = singleton.getRestService();
+TranslateService translateService = restService.getTranslateService();
+
+
+### 模板前端使用说明
+详细说明文档可以查看：https://www.npmjs.com/package/yyuap-template
+
+
+
 ## 预置数据 ##
 此处描述需要预置什么数据（可选）
