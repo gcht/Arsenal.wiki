@@ -93,10 +93,14 @@ uitemplate.url 表示的是模板服务地址，可以根据自己的需求换�
 accessKey ，accessScret 表示用于sdk rest 请求的加签认证使用的     
 
 ### 模板sdk使用说明
-UITemplateRestSingleton singleton= UITemplateRestSingleton.newInstance(tenantId, sysId, userId);
-RestService restService = singleton.getRestService();
-TranslateService translateService = restService.getTranslateService();
-
+    
+     
+   
+    UITemplateRestSingleton singleton= UITemplateRestSingleton.newInstance(tenantId, sysId, userId);
+    RestService restService = singleton.getRestService();
+    TranslateService translateService = restService.getTranslateService();
+    
+    
 
 ### 模板前端使用说明
 详细说明文档可以查看：https://www.npmjs.com/package/yyuap-template
